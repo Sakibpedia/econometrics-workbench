@@ -121,9 +121,9 @@ def insight_time_series_forecaster(result: dict[str, Any]) -> str:
     return f"AI analyst: a {direction} series; next values are {result['forecast']}."
 
 ENGINES: dict[str, dict[str, Any]] = {
-    "regression_desk": {"title": 'Regression Desk', "analyze": engine_regression_desk, "insight": insight_regression_desk, "sample": {'x': [1, 2, 3, 4, 5], 'y': [3, 5, 6, 9, 10]}},
-    "causal_impact": {"title": 'Causal Impact', "analyze": engine_causal_impact, "insight": insight_causal_impact, "sample": {'treated_pre': [10, 11, 10], 'treated_post': [15, 16, 15], 'control_pre': [10, 10, 11], 'control_post': [11, 10, 11]}},
-    "panel_data_analyzer": {"title": 'Panel Data Analyzer', "analyze": engine_panel_data_analyzer, "insight": insight_panel_data_analyzer, "sample": {'panels': [{'group': 'A', 'x': 1, 'y': 3}, {'group': 'A', 'x': 2, 'y': 5}, {'group': 'B', 'x': 1, 'y': 2}, {'group': 'B', 'x': 2, 'y': 4}]}},
-    "cointegration_lab": {"title": 'Cointegration Lab', "analyze": engine_cointegration_lab, "insight": insight_cointegration_lab, "sample": {'a': [10, 11, 12, 10, 11, 12], 'b': [9, 10, 11, 9, 10, 11]}},
-    "time_series_forecaster": {"title": 'Time Series Forecaster', "analyze": engine_time_series_forecaster, "insight": insight_time_series_forecaster, "sample": {'series': [10, 12, 11, 14, 15, 17], 'horizon': 3}},
+    "regression_desk": {"title": 'Regression Desk', "desc": 'Run an interpretable OLS regression with diagnostics and plain-language findings.', "analyze": engine_regression_desk, "insight": insight_regression_desk, "sample": {'x': [1, 2, 3, 4, 5], 'y': [3, 5, 6, 9, 10]}},
+    "causal_impact": {"title": 'Causal Impact', "desc": 'Difference-in-differences and event-study estimates with placebo checks.', "analyze": engine_causal_impact, "insight": insight_causal_impact, "sample": {'treated_pre': [10, 11, 10], 'treated_post': [15, 16, 15], 'control_pre': [10, 10, 11], 'control_post': [11, 10, 11]}},
+    "panel_data_analyzer": {"title": 'Panel Data Analyzer', "desc": 'Compare pooled, within and between estimates for panel data.', "analyze": engine_panel_data_analyzer, "insight": insight_panel_data_analyzer, "sample": {'panels': [{'group': 'A', 'x': 1, 'y': 3}, {'group': 'A', 'x': 2, 'y': 5}, {'group': 'B', 'x': 1, 'y': 2}, {'group': 'B', 'x': 2, 'y': 4}]}},
+    "cointegration_lab": {"title": 'Cointegration Lab', "desc": 'Test whether a long-run equilibrium relationship anchors two series.', "analyze": engine_cointegration_lab, "insight": insight_cointegration_lab, "sample": {'a': [10, 11, 12, 10, 11, 12], 'b': [9, 10, 11, 9, 10, 11]}},
+    "time_series_forecaster": {"title": 'Time Series Forecaster', "desc": 'Exponential smoothing and seasonal naive forecasts with held-out error.', "analyze": engine_time_series_forecaster, "insight": insight_time_series_forecaster, "sample": {'series': [10, 12, 11, 14, 15, 17], 'horizon': 3}},
 }
