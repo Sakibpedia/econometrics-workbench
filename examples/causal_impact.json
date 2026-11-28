@@ -1,0 +1,22 @@
+{
+  "treated_pre": [
+    10,
+    11,
+    10
+  ],
+  "treated_post": [
+    15,
+    16,
+    15
+  ],
+  "control_pre": [
+    10,
+    10,
+    11
+  ],
+  "control_post": [
+    11,
+    10,
+    11
+  ]
+}
